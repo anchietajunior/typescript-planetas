@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expedição Espacial</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #05060f; }
+      body { font-family: system-ui, -apple-system, sans-serif; }
+      canvas { display: block; width: 100%; height: 100%; }
+
+      /* Tela inicial. Existe por um motivo técnico: o Chrome nao deixa o
+         speechSynthesis falar antes do primeiro clique do usuario. Clicar no
+         foguete destrava o audio. Tambem resolve "como comeca?" pra quem nao le. */
+      #inicio {
+        position: fixed; inset: 0; display: grid; place-items: center;
+        background: radial-gradient(circle at 50% 45%, #1b2050, #05060f 70%);
+        cursor: pointer; user-select: none; -webkit-user-select: none;
+      }
+      #inicio.escondido { display: none; }
+      #foguete {
+        font-size: 22vmin; line-height: 1;
+        animation: flutuar 2.2s ease-in-out infinite;
+        filter: drop-shadow(0 0 40px rgba(255, 210, 120, 0.55));
+      }
+      @keyframes flutuar {
+        0%, 100% { transform: translateY(0) rotate(-8deg); }
+        50%      { transform: translateY(-4vmin) rotate(-8deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #foguete { animation: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="tela"></canvas>
+    <div id="inicio"><div id="foguete">🚀</div></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

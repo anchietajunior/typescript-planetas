@@ -1,0 +1,19 @@
+{
+  "name": "expedicao-espacial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "checar-hexagono": "! grep -rInE \"from '\\\\.\\\\./|\\\\b(window|document|localStorage|speechSynthesis|requestAnimationFrame|fetch|HTMLCanvasElement|Image)\\\\b\" src/dominio/ | grep -vE ':[0-9]+: *(\\*|//)'"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5",
+    "vitest": "^3.2.4"
+  }
+}

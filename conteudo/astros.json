@@ -1,0 +1,245 @@
+{
+  "_leia_me": [
+    "Este arquivo é o conteúdo do jogo. Dá pra mexer nele sem tocar em uma linha de código.",
+    "",
+    "'dominio' são FATOS sobre o astro: onde ele gira, quão longe fica da Terra, o que ele diz.",
+    "'aparencia' é como ele APARECE e SOA: cor, anel, timbre de voz.",
+    "O domínio só recebe a primeira seção. Ele não sabe que Marte é vermelho — só os adaptadores sabem.",
+    "",
+    "Nas falas dá pra usar lacunas, que a Distancia preenche sozinha:",
+    "  {anosDeCarro}  quantos anos de viagem de carro a 100 km/h",
+    "  {diasDeCarro}  o mesmo, em dias (pra Lua, que é pertinho)",
+    "  {distancia}    'oitenta e três milhões de quilômetros', por extenso",
+    "Assim, se você corrigir o km, a frase se corrige junto.",
+    "",
+    "Regras práticas: no máximo 2 frases curtas por fala (criança de 6 anos não espera",
+    "narração longa, e o Chrome corta fala acima de ~15s). 'raio' e 'raioOrbital' são",
+    "TAMANHO NA TELA, comprimidos de propósito: em escala real, Netuno estaria a 40",
+    "minutos de voo daqui e Júpiter não caberia no monitor. A distância verdadeira",
+    "aparece na fala, que é onde ela ensina alguma coisa.",
+    "Para acrescentar Plutão: copie um bloco em cada seção. Nada mais precisa mudar."
+  ],
+
+  "festa": "PARABÉNS! Você conheceu o sistema solar inteirinho! Agora todos nós somos seus amigos.",
+
+  "dominio": {
+    "Sol": {
+      "tipo": "estrela",
+      "orbita": null,
+      "raio": 90,
+      "raioDeConversa": 130,
+      "distanciaDaTerraKm": 149600000,
+      "falas": [
+        "Oi! Eu sou o Sol. Eu sou tão grande que caberia mais de um milhão de Terras dentro de mim!",
+        "Eu não sou uma bola de fogo, não! Eu sou uma bola gigante de gás muito, muito quente.",
+        "Minha luz demora oito minutos pra chegar na Terra. Quando você olha pra mim, você vê o passado!",
+        "De carro, você levaria {anosDeCarro} anos pra chegar em mim. Melhor não ir, né?",
+        "Sem mim não teria plantinha, nem bicho, nem você. Eu esquento o mundo inteiro."
+      ]
+    },
+
+    "Mercúrio": {
+      "tipo": "planeta",
+      "orbita": { "raio": 380, "periodo": 60, "fase": 2.1 },
+      "raio": 10,
+      "raioDeConversa": 70,
+      "distanciaDaTerraKm": 91700000,
+      "falas": [
+        "Oi! Eu sou Mercúrio, o menorzinho de todos os planetas. Mas eu corro mais rápido que todo mundo!",
+        "Eu moro pertinho do Sol. De dia eu fico escaldando, e de noite eu viro um sorvete!",
+        "Eu sou todo cheio de buracos, iguais aos da Lua. São marcas de pedras que bateram em mim.",
+        "Meu ano dura só oitenta e oito dias. Aqui você faria aniversário quatro vezes por ano!"
+      ]
+    },
+
+    "Vênus": {
+      "tipo": "planeta",
+      "orbita": { "raio": 520, "periodo": 96, "fase": 4.0 },
+      "raio": 16,
+      "raioDeConversa": 65,
+      "distanciaDaTerraKm": 41400000,
+      "falas": [
+        "Oi! Eu sou Vênus. Eu sou o planeta mais quentão de todos, mais quente até que Mercúrio!",
+        "Eu tenho um cobertor de nuvens tão grosso que segura todo o calor. Ninguém enxerga o meu chão.",
+        "Eu giro ao contrário de todo mundo. Aqui o Sol nasce do lado errado!",
+        "Eu e a Terra somos quase do mesmo tamanho. A gente parece irmã!"
+      ]
+    },
+
+    "Terra": {
+      "tipo": "planeta",
+      "orbita": { "raio": 660, "periodo": 137, "fase": 0 },
+      "raio": 17,
+      "raioDeConversa": 65,
+      "distanciaDaTerraKm": 0,
+      "falas": [
+        "Oi! Eu sou a Terra. Eu sou a sua casa, e a única com água, plantinha e bicho!",
+        "Eu pareço azul de longe porque eu sou quase toda coberta de água.",
+        "Eu tenho um cobertor de ar que deixa você respirar e me protege das pedras do espaço.",
+        "Eu levo um ano inteirinho pra dar uma volta no Sol. Por isso seu aniversário é uma vez por ano!"
+      ]
+    },
+
+    "Lua": {
+      "tipo": "satelite",
+      "orbita": { "raio": 90, "periodo": 20, "fase": 0, "emTornoDe": "Terra" },
+      "raio": 6,
+      "raioDeConversa": 50,
+      "distanciaDaTerraKm": 384400,
+      "falas": [
+        "Oi! Eu sou a Lua. Eu fico girando em volta da Terra, sem parar nunca.",
+        "De carro você chegaria em mim em {diasDeCarro} dias. Eu sou a vizinha mais pertinho!",
+        "Aqui não tem ar nem vento. As pegadas dos astronautas de cinquenta anos atrás ainda estão aqui!",
+        "Eu não tenho luz minha, não. Eu só reflito a luz do Sol, igual a um espelho."
+      ]
+    },
+
+    "Marte": {
+      "tipo": "planeta",
+      "orbita": { "raio": 800, "periodo": 183, "fase": 1.2 },
+      "raio": 12,
+      "raioDeConversa": 68,
+      "distanciaDaTerraKm": 78300000,
+      "falas": [
+        "Oi! Eu sou Marte, o planeta vermelho. Sabe por quê? Minha areia é toda enferrujada!",
+        "Eu tenho o maior vulcão de todos, o Monte Olimpo. Ele é três vezes mais alto que o Everest!",
+        "De carro, você levaria {anosDeCarro} anos pra chegar em mim. Melhor vir de foguete!",
+        "Eu tenho duas luinhas pequenininhas. Elas se chamam Fobos e Deimos."
+      ]
+    },
+
+    "Júpiter": {
+      "tipo": "planeta",
+      "orbita": { "raio": 1050, "periodo": 275, "fase": 3.3 },
+      "raio": 46,
+      "raioDeConversa": 55,
+      "distanciaDaTerraKm": 628700000,
+      "falas": [
+        "Oi! Eu sou Júpiter, o GIGANTE! Todos os outros planetas juntos cabem dentro de mim!",
+        "Aquela minha mancha vermelha é uma tempestade. Ela já está girando há centenas de anos!",
+        "Eu não tenho chão pra você pisar. Eu sou feito de gás, de fora até bem lá no fundo.",
+        "Eu tenho quase cem luas! A maior delas é maior do que o planeta Mercúrio."
+      ]
+    },
+
+    "Saturno": {
+      "tipo": "planeta",
+      "orbita": { "raio": 1300, "periodo": 380, "fase": 5.1 },
+      "raio": 40,
+      "raioDeConversa": 75,
+      "distanciaDaTerraKm": 1277000000,
+      "falas": [
+        "Oi! Eu sou Saturno, o do chapéu! Meus anéis são pedra e gelo girando em volta de mim.",
+        "Eu sou tão levinho que, se existisse uma banheira gigante, eu boiaria na água!",
+        "Meus anéis são enormes, mas fininhos. Quando eu viro de lado, eles quase somem!",
+        "Eu demoro trinta anos pra dar uma volta no Sol. Aqui você faria três aniversários na vida toda!"
+      ]
+    },
+
+    "Urano": {
+      "tipo": "planeta",
+      "orbita": { "raio": 1550, "periodo": 494, "fase": 0.6 },
+      "raio": 26,
+      "raioDeConversa": 60,
+      "distanciaDaTerraKm": 2721000000,
+      "falas": [
+        "Oi! Eu sou Urano. Eu giro deitado, rolando igual a uma bola no chão!",
+        "Eu sou azul esverdeado por causa de um gás que eu tenho, chamado metano.",
+        "Aqui é gelado demais. Eu sou o lugar mais frio de todo o sistema solar!",
+        "Eu também tenho anéis, mas eles são fininhos e escuros. Quase ninguém enxerga."
+      ]
+    },
+
+    "Netuno": {
+      "tipo": "planeta",
+      "orbita": { "raio": 1800, "periodo": 619, "fase": 2.8 },
+      "raio": 25,
+      "raioDeConversa": 60,
+      "distanciaDaTerraKm": 4347000000,
+      "falas": [
+        "Oi! Eu sou Netuno, o planeta mais longe do Sol. Daqui ele é só uma estrelinha no céu!",
+        "Eu tenho os ventos mais fortes do sistema solar. Eles sopram mais rápido que um avião!",
+        "De carro, você levaria {anosDeCarro} anos pra chegar aqui. Nem dá pra imaginar!",
+        "Eu demoro cento e sessenta e cinco anos pra dar uma volta no Sol. Desde que me descobriram, eu só fiz um aniversário!"
+      ]
+    },
+
+    "Plutão": {
+      "tipo": "planeta-anao",
+      "orbita": { "raio": 2050, "periodo": 752, "fase": 4.4 },
+      "raio": 5,
+      "raioDeConversa": 70,
+      "distanciaDaTerraKm": 5756000000,
+      "falas": [
+        "Oi! Eu sou Plutão. Eu já fui o nono planeta, mas hoje eu sou um planeta ANÃO!",
+        "Quem escolheu o meu nome foi uma menina de onze anos, lá na Inglaterra. Ela se chamava Venetia.",
+        "Eu tenho um coração gigante desenhado em mim, feito de gelo! Mas eu sou tão pequenininho que daqui você quase não vê.",
+        "Eu sou menor que a Lua! Se a Terra fosse uma bola de futebol, eu seria uma bolinha de pingue-pongue.",
+        "De carro você levaria {anosDeCarro} anos pra chegar aqui. Eu sou o mais longe de todos!",
+        "Eu demoro duzentos e quarenta e oito anos pra dar uma volta no Sol. Nunca terminei nem uma desde que me descobriram!"
+      ]
+    }
+  },
+
+  "_sobre_a_aparencia": [
+    "'imagem' é uma foto de verdade da NASA (créditos em public/imagens/astros/CREDITOS.md).",
+    "Ela é desenhada em modo aditivo: o fundo preto da foto some sozinho e as estrelas",
+    "aparecem por trás, sem precisar recortar nada em círculo.",
+    "",
+    "'escala' resolve o único problema disso: em cada foto o astro ocupa uma fatia",
+    "diferente da moldura. É o número que faz o disco sair do tamanho certo na tela.",
+    "Maior = o astro cresce. A Lua está em 4 porque na foto dela sobra muito céu preto;",
+    "Saturno está em 2.7 porque o número precisa caber os ANÉIS, não só o planeta.",
+    "Trocou a foto? Ajuste este número olhando a tela — é knob de calibração, não fórmula.",
+    "",
+    "'cor' e 'anel' continuam servindo: são o desenho de reserva, usado se a imagem",
+    "não carregar. O jogo nunca fica sem planeta na tela."
+  ],
+
+  "aparencia": {
+    "Sol": {
+      "cor": "#ffc83d", "imagem": "/imagens/astros/sol.jpg", "escala": 1.09,
+      "voz": { "altura": 0.75, "ritmo": 0.85 }
+    },
+    "Mercúrio": {
+      "cor": "#9c8e82", "imagem": "/imagens/astros/mercurio.jpg", "escala": 1.88,
+      "voz": { "altura": 1.7, "ritmo": 1.15 }
+    },
+    "Vênus": {
+      "cor": "#e8cda2", "imagem": "/imagens/astros/venus.jpg", "escala": 1.1,
+      "voz": { "altura": 1.35, "ritmo": 0.95 }
+    },
+    "Terra": {
+      "cor": "#3d7ec9", "imagem": "/imagens/astros/terra.jpg", "escala": 1.16,
+      "voz": { "altura": 1.05, "ritmo": 0.95 }
+    },
+    "Lua": {
+      "cor": "#c8c6bf", "imagem": "/imagens/astros/lua.jpg", "escala": 4,
+      "voz": { "altura": 1.5, "ritmo": 0.9 }
+    },
+    "Marte": {
+      "cor": "#c1502e", "imagem": "/imagens/astros/marte.jpg", "escala": 1,
+      "voz": { "altura": 0.85, "ritmo": 0.95 }
+    },
+    "Júpiter": {
+      "cor": "#d4a373", "imagem": "/imagens/astros/jupiter.jpg", "escala": 1.36,
+      "voz": { "altura": 0.4, "ritmo": 0.8 }
+    },
+    "Saturno": {
+      "cor": "#e3c98b", "anel": "#bda57a", "imagem": "/imagens/astros/saturno.jpg", "escala": 2.7,
+      "voz": { "altura": 0.6, "ritmo": 0.85 }
+    },
+    "Urano": {
+      "cor": "#8fd4d9", "imagem": "/imagens/astros/urano.jpg", "escala": 1.22,
+      "voz": { "altura": 1.2, "ritmo": 0.9 }
+    },
+    "Netuno": {
+      "cor": "#3f5ecb", "imagem": "/imagens/astros/netuno.jpg", "escala": 2.42,
+      "voz": { "altura": 0.7, "ritmo": 0.88 }
+    },
+    "Plutão": {
+      "cor": "#c9b7a2", "imagem": "/imagens/astros/plutao.jpg", "escala": 1.64,
+      "voz": { "altura": 1.8, "ritmo": 1.05 }
+    }
+  }
+}
